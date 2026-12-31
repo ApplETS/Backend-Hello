@@ -32,7 +32,7 @@ services:
     env_file:
       - ./core/.env
     volumes:
-      - ${HOST_CDN_DIR}:/usr/share/nginx/html:Z
+      - ${HOST_CDN_DIR}:/usr/share/nginx/html:z
   api.core:
     image: apicore
     build:
@@ -43,6 +43,8 @@ services:
       - "8082:8081"
     env_file:
       - ./core/.env
+    volumes:
+    - ${HOST_CDN_DIR}:${CONTAINER_DIR}:z
 volumes:
   cache:
     driver: local

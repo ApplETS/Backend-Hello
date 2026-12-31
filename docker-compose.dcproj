@@ -11,6 +11,10 @@
   </PropertyGroup>
   <ItemGroup>
     <None Include=".dockerignore" />
+    <None Include=".github\upgrades\scenarios\nuget-package-upgrade\plan.md" />
+    <None Include=".github\upgrades\scenarios\nuget-package-upgrade\scenario-instructions.md" />
+    <None Include=".github\upgrades\scenarios\nuget-package-upgrade\tasks\01-files-dependencies\progress-details.md" />
+    <None Include=".github\upgrades\scenarios\nuget-package-upgrade\tasks\02-emails-dependencies\progress-details.md" />
     <None Include="docker-compose.yaml" />
   </ItemGroup>
 </Project>
